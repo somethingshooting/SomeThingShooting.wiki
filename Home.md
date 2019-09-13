@@ -1,0 +1,2 @@
+使用目的
+SomeThingShootingの概要の記録
