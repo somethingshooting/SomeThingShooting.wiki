@@ -11,9 +11,9 @@ IObserbable.Subscribe(指定している型 => 処理) と記述します
 処理には関数を書いてもいいですし { } を用いて直接記述も可能です(1行なら{}は必要ない)
 Subscribeはいくつ書いても構いません
 
-具体的な使い方例(ReactiveProperty)
+具体的な使い方例(ReactivePropertyの例)
 ``` C#
-Public ReactiveProperty<int> HP;
+public ReactiveProperty<int> HP;
 private void Start() {
     HP.Subscribe(hp => Debug.Log("HPが" + hp + "になりました"));
 
